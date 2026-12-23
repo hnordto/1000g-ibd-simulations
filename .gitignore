@@ -1,0 +1,16 @@
+*.vcf
+*.vcf.gz
+*.tbi
+*.txt
+*.csv
+*.tsv
+*.log
+*.seg
+*.rds
+*.ZoneIdentifier
+data/
+*.def
+*.fam
+*.bed
+*.bim
+*.pdf
